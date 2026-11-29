@@ -1,4 +1,5 @@
 ---
+date: 2026-11-29
 lang: de
 ref: elephant
 'no': 30
