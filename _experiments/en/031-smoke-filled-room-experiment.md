@@ -1,4 +1,5 @@
 ---
+date: 2026-11-30
 lang: en
 ref: smoke
 'no': 31
