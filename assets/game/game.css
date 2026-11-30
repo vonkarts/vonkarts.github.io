@@ -342,3 +342,5 @@ h1.title{letter-spacing:-.035em}
 .all-list{list-style:none;padding:0;margin:24px 0 0}
 .all-list li{padding:12px 0;border-top:1px solid var(--line)}
 .all-list a{font-weight:600}
+
+.dates{font-family:"IBM Plex Mono",monospace;font-size:12px;color:var(--muted);margin-top:12px}

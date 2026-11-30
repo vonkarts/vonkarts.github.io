@@ -37,33 +37,33 @@ Adaylar doğrulanmadı: her rakam yayına girmeden önce orijinal makaleden kont
 | 28 | swearing | Küfür etmenin ağrıya etkisi, Stephens vd. (2009) | sırada |
 | 29 | lostmall | Sahte anı: alışveriş merkezinde kaybolmak, Loftus & Pickrell (1995) | sırada |
 | 30 | elephant | Fil ayna testi, Plotnik vd. (2006) | sırada |
+| 31 | smoke | Dumanla dolan oda, Latané & Darley (1968) | sırada |
+| 32 | dissonance | Bilişsel çelişki 1$/20$, Festinger & Carlsmith (1959) | sırada |
+| 33 | finelate | Kreş cezası, Gneezy & Rustichini (2000) | sırada |
+| 34 | mug | Sahiplik etkisi: kupa, Kahneman vd. (1990) | sırada |
+| 35 | framing | Asya hastalığı problemi, Tversky & Kahneman (1981) | sırada |
+| 36 | handwash | El yıkama, Semmelweis (1847) | sırada |
+| 37 | cleverhans | Akıllı Hans, Pfungst (1907) | sırada |
+| 38 | drivers | Sürücüler ortalamanın üstünde, Svenson (1981) | sırada |
+| 39 | doorstudy | Kapı deneyi, Simons & Levin (1998) | sırada |
+| 40 | ulcer | Mide ülseri ve bakteri, Marshall (1985) | sırada |
 
 ## Adaylar (öncelik sırasıyla; ünlüler önce)
 ### Sosyal psikoloji
-- Dumanla dolan oda, Latané & Darley (1968)
-- Bilişsel çelişki: 1 dolar / 20 dolar, Festinger & Carlsmith (1959)
 - Halo etkisi, Nisbett & Wilson (1977)
 - Robbers Cave yaz kampı, Sherif (1954) + eleştirileri
 - Stanford hapishane deneyi (1971) + eleştirileri (Le Texier 2019) — dikkat: sayısal, tahmin edilebilir bir sonucu yok; ancak "bugün ne biliyoruz" odaklı bir soruyla
 - Sahte fikir birliği, Ross vd. (1977) (tabela taşıma)
 - Pigmalyon etkisi, Rosenthal & Jacobson (1968) + eleştirileri
-- Kendini ortalamanın üstünde görmek: sürücüler, Svenson (1981)
-- Değişim körlüğü: kapı deneyi, Simons & Levin (1998)
 ### Davranışsal ekonomi
-- Sahiplik etkisi: kupa deneyi, Kahneman vd. (1990)
-- Para teşvikinin ters tepmesi: kreş cezası, Gneezy & Rustichini (2000)
-- Kelime çerçeveleme: Asya hastalığı problemi, Tversky & Kahneman (1981)
 - Bedava kurabiye / sıfır fiyat etkisi, Shampanier vd. (2007)
 - Kayıptan kaçınma: yazı-tura bahsi (Tom vd. 2007)
 ### Tıp ve sağlık (health: true)
-- El yıkama ve doğum ateşi, Semmelweis (1847)
-- Mide ülseri ve bakteri, Marshall (1984/85)
 - Sahte akupunktur, Haake vd. (2007, GERAC)
 - Hemşirelerin uyku ve hata oranı vb. (aday araştırılacak)
 ### Hayvanlar
 - Arıların dansı ve uzaklık, von Frisch (1967)
 - Kargaların yüz hatırlaması, Marzluff vd. (2010)
-- Akıllı Hans atı, Pfungst (1907)
 - Şempanze ve ultimatom oyunu, Jensen vd. (2007)
 - Ahtapotun kavanoz açması / öğrenme (aday araştırılacak)
 - Tavukların sayı yönü, Rugani vd. (2015)
@@ -84,4 +84,5 @@ Adaylar doğrulanmadı: her rakam yayına girmeden önce orijinal makaleden kont
 - Zaman algısı / beklenti etkisi (aday araştırılacak)
 
 ## Reddedildi
+- Tost hep yağlı tarafı üstüne mi düşer, Matthews (1995): 2001 okul deneyinin sonucu hakemli yayın değil, gazete haberi (2026-11-30)
 - Fiyat ve plasebo: pahalı ağrı kesici, Waber vd. (2008): yazarlardan Ariely'nin başka çalışmalarında veri sorunları çıktı; tartışmasız bir ana kaynak yerine açık etiketli plasebo (26) seçildi (2026-11-16)

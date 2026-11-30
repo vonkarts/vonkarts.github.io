@@ -52,6 +52,7 @@ Not: "today" adı Jekyll'da her sayfada dolu geliyor; bayrak adı bu yüzden dai
         <section class="srcs">
           <h2>{{ T.sources }}</h2>
           <ol class="src">{% for s in e.sources %}<li>{{ s[0] }} <a href="{{ s[1] }}" target="_blank" rel="noopener">{{ s[1] | remove: 'https://' }}</a></li>{% endfor %}</ol>
+          {%- if e.date %}<p class="dates">{{ T.published }} <time datetime="{{ e.date | date: '%Y-%m-%d' }}">{{ e.date | date: '%Y-%m-%d' }}</time></p>{% endif %}
         </section>
         {%- assign others = exps | where_exp: "x", "x.ref != e.ref" | reverse %}
         {%- if others.size > 0 %}

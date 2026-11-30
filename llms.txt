@@ -1,0 +1,23 @@
+---
+layout: null
+permalink: /llms.txt
+sitemap: false
+---
+# vonkarts
+
+> vonkarts is a free daily game: every day you guess the outcome of a real, published science experiment, then see the result, what we know today and the original sources. Five languages, no ads, no sign-up.
+
+Game names: Gut Check (English), Sezgi Testi (Türkçe), Bauchgefühl (Deutsch), Intuition (Français), Corazonada (Español).
+Every number on the site is checked against the original paper. Findings that failed to replicate or were criticised are marked as such.
+
+## Main pages
+- [Today's experiment (English)](https://vonkarts.com/)
+- [All experiments](https://vonkarts.com/experiments/)
+- [About and method](https://vonkarts.com/about/)
+- [Türkçe](https://vonkarts.com/tr/) · [Deutsch](https://vonkarts.com/de/) · [Français](https://vonkarts.com/fr/) · [Español](https://vonkarts.com/es/)
+
+## Experiments
+{% assign xs = site.experiments | where: "lang", "en" | sort: "no" | reverse -%}
+{% for x in xs -%}
+- [{{ x.seo_title | default: x.title }}]({{ x.url | absolute_url }}): {{ x.description }}
+{% endfor %}

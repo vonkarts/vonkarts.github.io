@@ -2,7 +2,7 @@
 
 **Play: [vonkarts.com](https://vonkarts.com)** · free, no ads, no sign-up
 
-A daily guessing game built on real, published experiments. Every day one study goes live in five languages. You read the setup, say what *you* would do, then guess what the participants actually did. After that you get the result, the original sources, and what science thinks of the finding today, including whether it held up when others tried to repeat it.
+vonkarts is a free daily game: every day you guess the outcome of a real, published science experiment, then see the result and its sources. Every day one study goes live in five languages. You read the setup, say what *you* would do, then guess what the participants actually did. After that you get the result, the original sources, and what science thinks of the finding today, including whether it held up when others tried to repeat it.
 
 | Language | Game | Link |
 |---|---|---|

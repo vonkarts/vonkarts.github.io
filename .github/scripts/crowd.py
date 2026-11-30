@@ -90,6 +90,9 @@ def summary():
         d = req(f"/stats/{page}", {"start": week, "end": end, "limit": n})
         return ", ".join(f"{x.get('name') or '(doğrudan)'} {x.get('count', 0)}" for x in (d.get("stats") or [])) or "-"
     print(f"::notice title=Nereden geldiler (7 gün)::{top('toprefs')}")
+    refs = req("/stats/toprefs", {"start": week, "end": end, "limit": 100}).get("stats") or []
+    ai = [f"{x.get('name')} {x.get('count', 0)}" for x in refs if any(k in str(x.get("name", "")).lower() for k in ("chatgpt", "openai", "perplexity", "gemini", "claude", "copilot", "bing.com/chat", "you.com", "deepseek"))]
+    print(f"::notice title=Yapay zekâdan gelenler (7 gün)::{', '.join(ai) or '-'}")
     print(f"::notice title=Ülkeler (7 gün)::{top('locations')}")
     h = req("/stats/hits", {"start": week, "end": end, "limit": 10})
     pages = ", ".join(f"{x['path']} {x.get('count', 0)}" for x in (h.get("hits") or []) if not x.get("event"))
