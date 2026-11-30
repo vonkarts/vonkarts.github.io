@@ -69,7 +69,6 @@ Adaylar doğrulanmadı: her rakam yayına girmeden önce orijinal makaleden kont
 - Tavukların sayı yönü, Rugani vd. (2015)
 ### Fizik ve gündelik bilim
 - Kedinin hep ayak üstü düşmesi / yükseklik (Whitney & Mehlhaff 1987) — dikkat: seçim yanlılığı
-- Tost hep yağlı tarafı üstüne mi düşer, Matthews (1995)
 - Yağmurda koşmak mı yürümek mi (Bocci 2012)
 - Spagetti neden ikiye kırılmaz, Audoly & Neukirch (2005)
 - Sıcak su borusunun donması vb. (Mpemba ile tekrar olmasın)
