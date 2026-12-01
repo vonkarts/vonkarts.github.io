@@ -1,4 +1,5 @@
 ---
+date: 2026-12-01
 lang: es
 ref: dissonance
 'no': 32

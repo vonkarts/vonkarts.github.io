@@ -1,4 +1,5 @@
 ---
+date: 2026-12-01
 lang: tr
 ref: dissonance
 'no': 32
