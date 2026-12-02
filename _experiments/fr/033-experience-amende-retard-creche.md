@@ -1,4 +1,5 @@
 ---
+date: 2026-12-02
 lang: fr
 ref: finelate
 'no': 33
