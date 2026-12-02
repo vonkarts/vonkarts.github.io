@@ -27,7 +27,7 @@ answer: 10
 q: Avec deux inconnus calmes dans la pièce, quel pourcentage d’étudiants a signalé la fumée ?
 you_real: Seuls 10 % des vrais étudiants assis à côté des deux inconnus calmes ont signalé la fumée. Seuls, ils étaient 75 %.
 original: Seuls, 75 % des étudiants ont signalé la fumée. À côté de deux personnes qui l’ignoraient, ils n’étaient plus que 10 %. Les autres ont continué à remplir leur questionnaire dans une pièce de plus en plus enfumée. Dans les groupes de trois vrais participants, quelqu’un a prévenu dans 38 % des groupes. Après coup, beaucoup ont dit avoir conclu que la fumée était sans doute sans danger.
-today: Les mêmes chercheurs avaient déjà montré qu’on aide moins vite quand d’autres sont présents (expérience 11, la crise entendue à l’interphone). Une méta-analyse de 2011, portant sur 105 résultats et plus de 7 700 personnes, a confirmé l’effet, mais l’a trouvé plus faible dans les situations clairement dangereuses.
+today: Les mêmes chercheurs avaient déjà montré qu’on aide moins vite quand d’autres sont présents (expérience 11, <a href="/fr/experiences/effet-du-temoin-experience/">la crise entendue à l’interphone</a>). Une méta-analyse de 2011, portant sur 105 résultats et plus de 7 700 personnes, a confirmé l’effet, mais l’a trouvé plus faible dans les situations clairement dangereuses.
 surprise: Dans les groupes de trois vrais participants, la probabilité que quelqu’un donne l’alerte (38 %) était plus faible que pour une personne seule (75 %).
 sources:
 - - Latané, B., & Darley, J. M. (1968). Group inhibition of bystander intervention in emergencies. Journal of Personality and Social Psychology, 10(3), 215–221.

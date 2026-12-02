@@ -27,7 +27,7 @@ answer: 10
 q: With two calm strangers in the room, what percentage of students reported the smoke?
 you_real: Only 10% of the real students who sat next to the two calm strangers reported the smoke. Alone, 75% did.
 original: Alone, 75% of the students reported the smoke. Next to two people who ignored it, only 10% did; the rest kept filling in the form while the room grew thick with smoke. In groups of three real participants, someone reported it in 38% of the groups. Afterwards, many said they had decided the smoke was probably harmless.
-today: The same authors had already shown that people are slower to help when others are around (experiment 11, the seizure over the intercom). A 2011 meta-analysis of 105 results from more than 7,700 people confirmed the effect but found it weaker in situations that are clearly dangerous.
+today: The same authors had already shown that people are slower to help when others are around (experiment 11, <a href="/experiments/bystander-effect-experiment/">the seizure over the intercom</a>). A 2011 meta-analysis of 105 results from more than 7,700 people confirmed the effect but found it weaker in situations that are clearly dangerous.
 surprise: In groups of three real participants, the chance that anyone at all reported the smoke (38%) was lower than for one person sitting alone (75%).
 sources:
 - - Latané, B., & Darley, J. M. (1968). Group inhibition of bystander intervention in emergencies. Journal of Personality and Social Psychology, 10(3), 215–221.

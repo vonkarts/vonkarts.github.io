@@ -26,7 +26,7 @@ answer: 47
 q: Quel pourcentage des personnes qui indiquaient le chemin a remarqué que l’homme avait changé ?
 you_real: Seuls 7 des 15 vrais passants (47 %) ont remarqué qu’ils parlaient à un autre homme.
 original: 7 personnes sur 15 ont remarqué l’échange. Les 8 autres ont continué à expliquer le chemin à un inconnu. Beaucoup ont dit ensuite que la seule chose bizarre était les ouvriers mal élevés avec leur porte. Tous ceux qui ont remarqué étaient des étudiants à peu près du même âge que les expérimentateurs. Ceux qui n’ont rien vu étaient plus âgés.
-today: 'C’est l’une des démonstrations les plus connues de la « cécité au changement » : nous ne gardons qu’une image approximative de ce qui est devant nous, et nous la vérifions rarement. C’est aussi une des raisons pour lesquelles les chercheurs restent prudents avec les témoignages oculaires.'
+today: 'C’est l’une des démonstrations les plus connues de la « cécité au changement » : nous ne gardons qu’une image approximative de ce qui est devant nous, et nous la vérifions rarement. C’est aussi une des raisons pour lesquelles les chercheurs restent prudents avec les <a href="/fr/experiences/loftus-palmer-experience-accident-voiture/">témoignages oculaires</a>.'
 surprise: Tout l’échange derrière la porte a duré environ une seconde.
 sources:
 - - Simons, D. J., & Levin, D. T. (1998). Failure to detect changes to people during a real-world interaction. Psychonomic Bulletin & Review, 5(4), 644–649.
