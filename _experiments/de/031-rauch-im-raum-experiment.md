@@ -27,7 +27,7 @@ answer: 10
 q: Wie viel Prozent der Studenten meldeten den Rauch, wenn zwei ruhige Fremde im Raum saßen?
 you_real: Nur 10 % der echten Studenten neben den zwei ruhigen Fremden meldeten den Rauch. Allein waren es 75 %.
 original: Allein meldeten 75 % der Studenten den Rauch. Neben zwei Leuten, die ihn ignorierten, waren es nur 10 %. Die anderen füllten weiter ihren Bogen aus, während der Raum immer dichter wurde. In Gruppen aus drei echten Teilnehmern meldete in 38 % der Gruppen jemand den Rauch. Hinterher sagten viele, sie hätten entschieden, dass der Rauch wohl harmlos sei.
-today: Dieselben Forscher hatten schon gezeigt, dass Menschen langsamer helfen, wenn andere dabei sind (Experiment 11, der Anfall über die Sprechanlage). Eine Metaanalyse von 2011 mit 105 Ergebnissen von über 7.700 Personen bestätigte den Effekt, fand ihn aber schwächer in eindeutig gefährlichen Situationen.
+today: Dieselben Forscher hatten schon gezeigt, dass Menschen langsamer helfen, wenn andere dabei sind (Experiment 11, <a href="/de/experimente/zuschauereffekt-experiment/">der Anfall über die Sprechanlage</a>). Eine Metaanalyse von 2011 mit 105 Ergebnissen von über 7.700 Personen bestätigte den Effekt, fand ihn aber schwächer in eindeutig gefährlichen Situationen.
 surprise: In Gruppen aus drei echten Teilnehmern war die Chance, dass überhaupt jemand den Rauch meldete (38 %), kleiner als bei einer Person allein (75 %).
 sources:
 - - Latané, B., & Darley, J. M. (1968). Group inhibition of bystander intervention in emergencies. Journal of Personality and Social Psychology, 10(3), 215–221.

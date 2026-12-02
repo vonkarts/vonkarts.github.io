@@ -37,7 +37,7 @@ def style_warnings(lang, d, rel):
     import re as _re
     out = []
     def walk(v):
-        if isinstance(v, str): yield v
+        if isinstance(v, str): yield _re.sub(r"<[^>]+>", "", v)  # bağlantı etiketleri yazım denetimine girmez
         elif isinstance(v, list):
             for x in v: yield from walk(x)
         elif isinstance(v, dict):

@@ -27,7 +27,7 @@ answer: 10
 q: İki sakin yabancının olduğu odada öğrencilerin yüzde kaçı dumanı haber verdi?
 you_real: İki sakin yabancının yanında oturan gerçek öğrencilerin yalnızca %10’u dumanı haber verdi. Yalnızken bu oran %75’ti.
 original: Yalnızken öğrencilerin %75’i dumanı haber verdi. Dumanı umursamayan iki kişinin yanında bu oran %10’a düştü. Geri kalanlar oda dumanla dolarken formu doldurmaya devam etti. Üç gerçek katılımcıdan oluşan gruplarda grupların %38’inde biri haber verdi. Sonradan birçoğu dumanın büyük ihtimalle zararsız olduğuna karar verdiğini söyledi.
-today: Aynı araştırmacılar daha önce başkaları varken insanların daha geç yardım ettiğini göstermişti (11. deney, interkomdaki nöbet). 2011’de 7.700’den fazla kişiden gelen 105 sonucu bir araya getiren bir meta-analiz etkiyi doğruladı. Ama açıkça tehlikeli durumlarda etkinin zayıfladığını buldu.
+today: Aynı araştırmacılar daha önce başkaları varken insanların daha geç yardım ettiğini göstermişti (11. deney, <a href="/tr/deneyler/seyirci-etkisi-deneyi/">interkomdaki nöbet</a>). 2011’de 7.700’den fazla kişiden gelen 105 sonucu bir araya getiren bir meta-analiz etkiyi doğruladı. Ama açıkça tehlikeli durumlarda etkinin zayıfladığını buldu.
 surprise: Üç gerçek katılımcının olduğu gruplarda herhangi birinin haber verme ihtimali (%38), tek başına oturan birinin ihtimalinden (%75) düşüktü.
 sources:
 - - Latané, B., & Darley, J. M. (1968). Group inhibition of bystander intervention in emergencies. Journal of Personality and Social Psychology, 10(3), 215–221.

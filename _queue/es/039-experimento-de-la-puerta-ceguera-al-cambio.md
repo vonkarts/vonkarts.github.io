@@ -26,7 +26,7 @@ answer: 47
 q: ¿Qué porcentaje de las personas que daban indicaciones notó que el hombre había cambiado?
 you_real: Solo 7 de los 15 peatones reales (47 %) notaron que hablaban con otro hombre.
 original: 7 de las 15 personas notaron el cambio; las otras 8 siguieron explicándole el camino a un desconocido. Muchas dijeron después que lo único raro habían sido los operarios maleducados de la puerta. Todos los que se dieron cuenta eran estudiantes de más o menos la edad de los investigadores. Los que no, eran mayores.
-today: 'Es una de las demostraciones más conocidas de la «ceguera al cambio»: guardamos solo una imagen aproximada de lo que tenemos delante y rara vez la volvemos a comprobar. También por eso los investigadores tratan con cautela los recuerdos de los testigos.'
+today: 'Es una de las demostraciones más conocidas de la «ceguera al cambio»: guardamos solo una imagen aproximada de lo que tenemos delante y rara vez la volvemos a comprobar. También por eso los investigadores tratan con cautela los <a href="/es/experimentos/loftus-palmer-experimento-accidente-coche/">recuerdos de los testigos</a>.'
 surprise: Todo el cambio detrás de la puerta duró más o menos un segundo.
 sources:
 - - Simons, D. J., & Levin, D. T. (1998). Failure to detect changes to people during a real-world interaction. Psychonomic Bulletin & Review, 5(4), 644–649.

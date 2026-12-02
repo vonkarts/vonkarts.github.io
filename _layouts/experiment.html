@@ -55,10 +55,14 @@ Not: "today" adı Jekyll'da her sayfada dolu geliyor; bayrak adı bu yüzden dai
           {%- if e.date %}<p class="dates">{{ T.published }} <time datetime="{{ e.date | date: '%Y-%m-%d' }}">{{ e.date | date: '%Y-%m-%d' }}</time></p>{% endif %}
         </section>
         {%- assign others = exps | where_exp: "x", "x.ref != e.ref" | reverse %}
+        {%- assign picked = "|" %}{% assign pc = 0 %}
+        {%- for r in site.data.related[e.ref] %}{% assign hit = exps | where: "ref", r | first %}{% if hit and pc < 3 %}{% assign picked = picked | append: r | append: "|" %}{% assign pc = pc | plus: 1 %}{% endif %}{% endfor %}
+        {%- for x in others %}{% if pc < 3 %}{% assign key = "|" | append: x.ref | append: "|" %}{% unless picked contains key %}{% assign picked = picked | append: x.ref | append: "|" %}{% assign pc = pc | plus: 1 %}{% endunless %}{% endif %}{% endfor %}
+        {%- assign prefs = picked | split: "|" %}
         {%- if others.size > 0 %}
         <nav class="more" aria-label="{{ T.more }}">
           <h2>{{ T.more }}</h2>
-          <ul>{% for x in others limit: 3 %}{% assign XN = x.no | prepend: '00' | slice: -2, 2 %}<li><a href="{{ x.url | relative_url }}"><span class="arc-no">{{ XN }}</span> {{ x.title }}</a> <span class="more-q">{{ x.q }}</span></li>{% endfor %}</ul>
+          <ul>{% for r in prefs %}{% if r != "" %}{% assign x = exps | where: "ref", r | first %}{% assign XN = x.no | prepend: '00' | slice: -2, 2 %}<li><a href="{{ x.url | relative_url }}"><span class="arc-no">{{ XN }}</span> {{ x.title }}</a> <span class="more-q">{{ x.q }}</span></li>{% endif %}{% endfor %}</ul>
         </nav>
         {%- endif %}
       </article>

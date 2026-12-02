@@ -26,7 +26,7 @@ answer: 47
 q: Wie viel Prozent der Wegerklärer bemerkten, dass der Mann ein anderer war?
 you_real: Nur 7 der 15 echten Passanten (47 %) bemerkten, dass sie mit einem anderen Mann sprachen.
 original: 7 der 15 Personen bemerkten den Tausch. Die anderen 8 erklärten einem Fremden weiter den Weg. Viele von ihnen sagten hinterher, das einzig Seltsame seien die unhöflichen Männer mit der Tür gewesen. Alle, die es bemerkten, waren Studierende im Alter der Versuchsleiter. Wer es nicht bemerkte, war älter.
-today: 'Das ist eine der bekanntesten Demonstrationen der „Veränderungsblindheit“: Wir behalten nur ein grobes Bild dessen, was vor uns ist, und prüfen es selten neu. Auch deshalb gehen Forscher mit Zeugenaussagen vorsichtig um.'
+today: 'Das ist eine der bekanntesten Demonstrationen der „Veränderungsblindheit“: Wir behalten nur ein grobes Bild dessen, was vor uns ist, und prüfen es selten neu. Auch deshalb gehen Forscher mit <a href="/de/experimente/loftus-palmer-autounfall-experiment/">Zeugenaussagen</a> vorsichtig um.'
 surprise: Der ganze Tausch hinter der Tür dauerte etwa eine Sekunde.
 sources:
 - - Simons, D. J., & Levin, D. T. (1998). Failure to detect changes to people during a real-world interaction. Psychonomic Bulletin & Review, 5(4), 644–649.

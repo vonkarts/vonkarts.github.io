@@ -27,7 +27,7 @@ answer: 10
 q: Con dos desconocidos tranquilos en la sala, ¿qué porcentaje de estudiantes avisó del humo?
 you_real: Solo el 10 % de los estudiantes reales sentados junto a los dos desconocidos tranquilos avisó del humo. Solos, lo hizo el 75 %.
 original: Solos, el 75 % de los estudiantes avisó del humo. Junto a dos personas que lo ignoraban, solo el 10 %. Los demás siguieron rellenando el cuestionario mientras la sala se llenaba de humo. En grupos de tres participantes reales, alguien avisó en el 38 % de los grupos. Después, muchos dijeron que habían decidido que el humo seguramente era inofensivo.
-today: Los mismos investigadores ya habían mostrado que la gente ayuda más tarde cuando hay otros presentes (experimento 11, el ataque oído por el interfono). Un metaanálisis de 2011 con 105 resultados de más de 7.700 personas confirmó el efecto, pero lo encontró más débil en situaciones claramente peligrosas.
+today: Los mismos investigadores ya habían mostrado que la gente ayuda más tarde cuando hay otros presentes (experimento 11, <a href="/es/experimentos/efecto-espectador-experimento/">el ataque oído por el interfono</a>). Un metaanálisis de 2011 con 105 resultados de más de 7.700 personas confirmó el efecto, pero lo encontró más débil en situaciones claramente peligrosas.
 surprise: En los grupos de tres participantes reales, la probabilidad de que alguien avisara (38 %) era menor que la de una persona sola (75 %).
 sources:
 - - Latané, B., & Darley, J. M. (1968). Group inhibition of bystander intervention in emergencies. Journal of Personality and Social Psychology, 10(3), 215–221.

@@ -26,7 +26,7 @@ answer: 47
 q: Yol tarif eden kişilerin yüzde kaçı adamın değiştiğini fark etti?
 you_real: 15 gerçek yayadan yalnızca 7’si (%47) başka bir adamla konuştuğunu fark etti.
 original: 15 kişiden 7’si değişikliği fark etti. Diğer 8’i bir yabancıya yol tarif etmeye devam etti. Fark etmeyenlerin çoğu sonradan tek tuhaf şeyin kapıyı taşıyan kaba adamlar olduğunu söyledi. Fark edenlerin hepsi araştırmacılarla aşağı yukarı aynı yaştaki öğrencilerdi. Fark etmeyenler daha yaşlıydı.
-today: 'Bu, “değişim körlüğünün” en bilinen gösterilerinden biri: Önümüzdekinin sadece kaba bir resmini tutuyoruz ve onu nadiren yeniden kontrol ediyoruz. Araştırmacıların görgü tanığı hafızasına dikkatle yaklaşmasının sebeplerinden biri de bu.'
+today: 'Bu, “değişim körlüğünün” en bilinen gösterilerinden biri: Önümüzdekinin sadece kaba bir resmini tutuyoruz ve onu nadiren yeniden kontrol ediyoruz. Araştırmacıların <a href="/tr/deneyler/loftus-palmer-araba-kazasi-deneyi/">görgü tanığı hafızasına</a> dikkatle yaklaşmasının sebeplerinden biri de bu.'
 surprise: Kapının arkasındaki değişim toplam bir saniye kadar sürdü.
 sources:
 - - Simons, D. J., & Levin, D. T. (1998). Failure to detect changes to people during a real-world interaction. Psychonomic Bulletin & Review, 5(4), 644–649.
