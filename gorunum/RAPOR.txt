@@ -1,0 +1,57 @@
+Görünüm bekçisi · 2026-12-02T00:03:24.993Z · 3 hata
+
+en-ana  /
+  - sorun yok
+
+en-deney  /experiments/cognitive-dissonance-experiment/
+  - sorun yok
+
+en-hakkinda  /about/
+  - sorun yok
+
+tr-ana  /tr/
+  - sorun yok
+
+tr-deney  /tr/deneyler/bilissel-celiski-deneyi/
+  - sorun yok
+
+tr-hakkinda  /tr/hakkinda/
+  - sorun yok
+
+de-ana  /de/
+  - sorun yok
+
+de-deney  /de/experimente/kognitive-dissonanz-experiment/
+  - sorun yok
+
+de-hakkinda  /de/ueber/
+  - sorun yok
+
+fr-ana  /fr/
+  - sorun yok
+
+fr-deney  /fr/experiences/experience-dissonance-cognitive/
+  - sorun yok
+
+fr-hakkinda  /fr/a-propos/
+  - sorun yok
+
+es-ana  /es/
+  - sorun yok
+
+es-deney  /es/experimentos/experimento-disonancia-cognitiva/
+  - sorun yok
+
+es-hakkinda  /es/acerca-de/
+  - sorun yok
+
+tr-404  /tr/bosanma-sonrasi-erkekler/
+  - HATA: 404 sayfasında sayaç betiği yok
+  - HATA: 404 sayfasında 5 dil düğmesi yok
+  - HATA: 404 sayfası dili Türkçe seçmedi
+
+en-ana-acik  /
+  - sorun yok
+
+en-ana-masaustu  /
+  - sorun yok
