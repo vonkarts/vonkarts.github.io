@@ -1,4 +1,5 @@
 ---
+date: 2026-12-03
 lang: fr
 ref: mug
 'no': 34
