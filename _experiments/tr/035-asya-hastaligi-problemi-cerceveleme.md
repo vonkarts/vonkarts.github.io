@@ -1,4 +1,5 @@
 ---
+date: 2026-12-04
 lang: tr
 ref: framing
 'no': 35
