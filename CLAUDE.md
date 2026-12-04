@@ -63,6 +63,8 @@ Tasarım kuralları: `DESIGN.md` (esas kaynak).
 - 2026-11-01: Geri dönüş için RSS, "ana ekrana ekle" (PWA), bildirim ve e-posta listesi konuşuldu; kullanıcı "dursun, site daha oturmadı" dedi. Yeniden önerme; kullanıcı açarsa önerilen sıra: RSS + ana ekrana ekle (kişisel veri yok), e-posta sonra (GDPR, hesap), bildirim hayır (dış kod).
 - 2026-11-01: ChatGPT'nin SEO/GEO önerileri (deney sayfalarını uzun makaleye çevirmek, "oyunu atla" linki, konu makaleleri, anahtar kelime araştırması) değerlendirildi; kullanıcı "gerek yok, site spama düşmesin yeter" dedi → dursun. Öncelik: Google spam politikalarına uymak (toplu/şişirilmiş içerik yok, kullanıcıya ve Google'a aynı içerik, gerçek kaynaklı deneyler).
 
+- 2026-12-04: JSON-LD'ye `citation` (DOI) eklemek önerildi; kullanıcı "gerek yok" dedi → dursun. Şema mevcut hâliyle (WebSite + BlogPosting) kalır.
+
 ## Güvenlik (kullanıcının kuralı, 2026-11-06: "bilmesem de atlama")
 - Kullanıcı teknik güvenliği bilmeyebilir; Claude her işte güvenliği kendisi düşünür, riski fark edince sorulmasa da söyler ve önlemini alır.
 - Dışarıdan gelen kod (başka GitHub depoları, indirilen dosyalar) çalıştırılmaz ve depoya kopyalanmaz. İncelemek gerekirse scratchpad'de ayrı bir klasöre klonlanır, yalnızca okunur. Kural/fikir alınırsa kendi cümlelerimizle özetlenir, kaynak ve lisans yazılır (ör. `_plan/yazim-kurallari.md`).
