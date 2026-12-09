@@ -1,4 +1,5 @@
 ---
+date: 2026-12-09
 lang: de
 ref: ulcer
 'no': 40
