@@ -3,6 +3,10 @@
   "avg": 84.0,
   "n": 2
  },
+ "doorstudy": {
+  "avg": 51.0,
+  "n": 1
+ },
  "finelate": {
   "dist": [
    0.5,
