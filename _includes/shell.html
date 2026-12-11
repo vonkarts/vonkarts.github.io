@@ -7,3 +7,10 @@
       <a class="mark notranslate" translate="no" id="mark" href="{{ T.home | relative_url }}" aria-label="vonkarts">vonkarts</a>
       <div class="meta"><span id="streak">{{ T.streak }} 0</span><span class="week" id="week" aria-hidden="true"></span></div>
     </header>
+    {%- comment -%} Dil önerisi: tarayıcı dili sayfanın dilinden farklıysa altta küçük şerit (otomatik yönlendirme yok). {%- endcomment -%}
+    <div class="lang-hint" id="lang-hint" hidden>
+      {%- for t in site.data.game %}{% if t[0] != L %}
+      {%- assign target = t[1].home %}{% for v in versions %}{% if v.lang == t[0] %}{% assign target = v.url %}{% endif %}{% endfor %}
+      <template data-lang="{{ t[0] }}" data-href="{{ target | relative_url }}" data-text="{{ t[1].lang_hint | escape }}" data-close="{{ t[1].lang_hint_close | escape }}"></template>
+      {%- endif %}{% endfor %}
+    </div>

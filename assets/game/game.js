@@ -472,5 +472,36 @@ function boot(){
     G.from("#week i", { scale:0, duration:.4, stagger:.05, ease:"back.out(3)", delay:.3 });
   }
 }
+/* Dil önerisi: tarayıcı dili (ya da ziyaretçinin önceki seçimi) bu sayfanın dilinden farklıysa
+   altta küçük bir şerit gösterir. Otomatik yönlendirme yapmaz. */
+function langHint(){
+  try{
+    var box=document.getElementById("lang-hint"); if(!box) return;
+    var L=(document.documentElement.lang||"en").slice(0,2);
+    var get=function(k){try{return localStorage.getItem(k)}catch(e){return null}};
+    var set=function(k,v){try{localStorage.setItem(k,v)}catch(e){}};
+    document.querySelectorAll(".lang-menu a[data-lang]").forEach(function(a){
+      a.addEventListener("click",function(){ set("vk-lang",a.getAttribute("data-lang")); });
+    });
+    if(get("vk-lang-x")==="1") return;
+    var want=get("vk-lang");
+    if(!want){
+      var list=navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||""];
+      for(var i=0;i<list.length;i++){ var c=String(list[i]).toLowerCase().slice(0,2);
+        if(/^(en|tr|de|fr|es)$/.test(c)){ want=c; break; } }
+    }
+    if(!want||want===L) return;
+    var t=box.querySelector('template[data-lang="'+want+'"]'); if(!t) return;
+    var a=document.createElement("a");
+    a.href=t.getAttribute("data-href"); a.lang=want; a.hreflang=want;
+    a.textContent=t.getAttribute("data-text")+" →";
+    a.addEventListener("click",function(){ set("vk-lang",want); });
+    var b=document.createElement("button"); b.type="button"; b.textContent="×";
+    b.setAttribute("aria-label",t.getAttribute("data-close")); b.lang=want;
+    b.addEventListener("click",function(){ set("vk-lang-x","1"); box.hidden=true; document.body.classList.remove("has-lang-hint"); });
+    box.appendChild(a); box.appendChild(b); box.hidden=false; document.body.classList.add("has-lang-hint");
+  }catch(e){}
+}
 boot();
+langHint();
 })();
