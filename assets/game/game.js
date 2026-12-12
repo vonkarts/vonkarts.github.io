@@ -435,7 +435,19 @@ function shareStory(btn, sc){
   var label = btn.textContent;
   var go = function(file){
     if (!file) return;
-    if (navigator.canShare && navigator.canShare({ files:[file] })) {
+    var ua = navigator.userAgent || "";
+    var inApp = /Instagram|FBAN|FBAV|FB_IAB|musical_ly|TikTok|Line\//i.test(ua);
+    if (inApp || (/Android|iPhone|iPad/i.test(ua) && !(navigator.canShare && navigator.canShare({ files:[file] })))) {
+      // Uygulama içi tarayıcı: paylaş menüsü ve indirme çalışmıyor; görseli büyük göster, basılı tutup kaydetsin
+      var rd = new FileReader();
+      rd.onload = function(){
+        var ov = document.createElement("div"); ov.className = "story-ov"; ov.setAttribute("role", "dialog");
+        ov.innerHTML = '<img alt="" src="' + rd.result + '"><p>' + esc(T.story_hold) + '</p><button type="button">' + esc(T.lang_hint_close) + '</button>';
+        ov.querySelector("button").addEventListener("click", function(){ ov.remove(); });
+        document.body.appendChild(ov);
+      };
+      rd.readAsDataURL(file);
+    } else if (navigator.canShare && navigator.canShare({ files:[file] })) {
       navigator.share({ files:[file] }).catch(function(){});
     } else {
       // Paylaş menüsü yok (çoğu uygulama içi tarayıcı): görsel indirilir

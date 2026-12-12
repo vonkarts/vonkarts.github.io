@@ -353,3 +353,8 @@ h1.title{letter-spacing:-.035em}
 .lang-hint button{background:none;border:0;color:var(--muted);font:inherit;font-size:18px;line-height:1;width:32px;height:32px;border-radius:50%;cursor:pointer}
 .lang-hint button:hover{color:var(--fg)}
 body.has-lang-hint{padding-bottom:76px}
+/* Uygulama içi tarayıcıda hikâye görseli (basılı tut, kaydet) */
+.story-ov{position:fixed;inset:0;z-index:60;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:20px;background:rgba(0,0,0,.88)}
+.story-ov img{max-width:100%;max-height:72vh;border-radius:12px;-webkit-touch-callout:default;user-select:auto}
+.story-ov p{margin:0;max-width:340px;text-align:center;color:#ece8df;font-family:var(--mono);font-size:14px;line-height:1.5}
+.story-ov button{background:none;border:1px solid #556;color:#ece8df;font-family:var(--mono);font-size:14px;padding:10px 22px;border-radius:999px;cursor:pointer}
