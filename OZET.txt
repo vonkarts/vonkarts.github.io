@@ -1,0 +1,4 @@
+tr hikâye: AÇILDI: Görsele basılı tut ve kaydet, sonra hikâyene ekle. | img 1080px
+tr kapat: kapandı
+de hikâye: AÇILDI: Halte das Bild gedrückt, um es zu speichern, und füge es dann deiner Story hinzu. | img 1080px
+de kapat: kapandı
